@@ -141,14 +141,6 @@ I work closely with clients to ensure their websites and stores are **stable, sc
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=moiz-haider&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=moiz-haider&layout=compact)
-
----
-
 ## 🤝 Let’s Work Together
 
 - CMS Development (WordPress & Content Platforms)
