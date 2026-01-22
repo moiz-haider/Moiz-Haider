@@ -137,23 +137,3 @@ I work closely with clients to ensure their websites and stores are **stable, sc
 - **WooCommerce Store Optimization**  
   Performance tuning, UX improvements & payment integrations  
 
-(More projects added regularly 🚀)
-
----
-
-## 🤝 Let’s Work Together
-
-- CMS Development (WordPress & Content Platforms)
-- Shopify & Ecommerce Development
-- Website Performance & SEO Optimization
-- Long-term Website & Store Support
-
-📩 Message me to discuss your project  
-⏱ Available 7 days a week | ⚡ Fast communication | ✅ Reliable & Transparent
-
----
-
-### 🔑 Keywords
-CMS Developer · WordPress Developer · Shopify Developer · WooCommerce ·  
-Ecommerce Websites · Scalable CMS · Website Optimization ·  
-CMS Migration · Responsive Design · SEO-Ready Websites
