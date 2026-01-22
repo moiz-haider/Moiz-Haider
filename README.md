@@ -2,7 +2,7 @@
 
 🚀 **CMS & Ecommerce Developer | WordPress & Shopify**  
 💼 **8+ Years Experience** in scalable CMS & ecommerce solutions  
-💰 Freelance Developer | $20/hr  
+💰 Freelance Developer | $25/hr  
 
 ---
 
