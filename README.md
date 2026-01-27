@@ -1,10 +1,9 @@
 # Hi, I’m Moiz Haider 👋
 
-🚀 **Full Stack Developer | CMS, Ecommerce & Web Applications**
-💼 **8+ Years Experience** building scalable, production-ready web solutions
-🏆 **40+ Successful Projects Delivered** across CMS, ecommerce & full stack applications
+🚀 Full Stack Developer | Node.js, Python, React, Angular | CMS & Ecommerce Expert
+💼 8+ Years Experience building scalable, production-ready web solutions
+🏆 40+ Successful Projects Delivered across CMS, ecommerce & full stack applications
 💰 Freelance Developer | $25/hr
-
 ---
 
 ## 👨‍💻 About Me
