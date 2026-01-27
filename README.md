@@ -64,6 +64,6 @@ If you’re planning a **new project, a major rebuild, or a scalable product**, 
 
 ## 📫 Contact Me
 - **Email:** moiz@metalabstech.com  
-- **LinkedIn:** [linkedin.com/in/moizhaider](https://www.linkedin.com/in/moiz-haider)
+- **LinkedIn:** [linkedin.com/in/moizhaider](https://www.linkedin.com/in/moiz-haider-6397b91b2/)
 ---
 
